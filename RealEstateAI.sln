@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.5.11709.299 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{42500843-54A9-4E37-8BFA-E6D0DA7B3DE8}"
+	ProjectSection(SolutionItems) = preProject
+		.dockerignore = .dockerignore
+		docker-compose.yml = docker-compose.yml
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GuardrailsService", "src\GuardrailsService\GuardrailsService.csproj", "{F05AF86E-071F-4F98-AF91-616F62704836}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F05AF86E-071F-4F98-AF91-616F62704836}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F05AF86E-071F-4F98-AF91-616F62704836}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F05AF86E-071F-4F98-AF91-616F62704836}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F05AF86E-071F-4F98-AF91-616F62704836}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F05AF86E-071F-4F98-AF91-616F62704836} = {42500843-54A9-4E37-8BFA-E6D0DA7B3DE8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E92D37DA-9030-42EB-9D51-37A2C80D00AF}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,20 @@
+services:
+
+  guardrails-service:
+    build:
+      context: ./src/GuardrailsService
+      dockerfile: Dockerfile
+    container_name: guardrails-service
+    ports:
+      - "8003:8080"
+    env_file:
+      - ./src/GuardrailsService/.env
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8003/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
